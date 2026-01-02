@@ -1,0 +1,11 @@
+node_modules
+.env
+.DS_Store
+dist
+dist-ssr
+coverage
+cache
+artifacts
+typechain
+typechain-types
+hardhat.config.js
